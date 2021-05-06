@@ -14,6 +14,3 @@
 
 # Install Platform IO
 * see [[Install PlatformIO for VSCode / Get started|https://docs.platformio.org/en/latest/integration/ide/vscode.html#ide-vscode]]
-
-# Clone the repository
-* git clone https://github.com/fooandbar/Mks-Robin-Nano-Marlin2.0-Firmware-For-Selpic-Star-A.LABISTS-SX1.git
